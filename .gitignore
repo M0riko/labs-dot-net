@@ -5,3 +5,5 @@
 .idea/
 *.db-shm
 *.db-wal
+*.pdf
+*.docx
