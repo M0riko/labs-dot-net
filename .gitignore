@@ -3,3 +3,5 @@
 *.user
 .vs/
 .idea/
+*.db-shm
+*.db-wal
